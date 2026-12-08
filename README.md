@@ -69,8 +69,8 @@ An independent WordPress theme shop creating accessible, customisable themes for
 
 When I'm not developing software, you'll probably find me:
 
-- 🎸 Playing bass and making music
-- 🌊 Spending time by the ocean
+- 🎸 Playing and making music
+- 🌊 Spending time in the ocean
 - 🌿 Exploring nature
 
 ## 📫 Connect with Me
