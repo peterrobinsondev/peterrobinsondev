@@ -13,7 +13,7 @@ My background spans traditional web development, WordPress product development a
 
 I'm also the founder of **Out the Box**, an independent WordPress theme shop launched in 2015, with themes used around the world.
 
-I have a passion for creating things — whether it's a content management system, a browser game or an application that solves an everyday problem.
+I have a passion for creating things - whether it's a content management system, a browser game or an application that solves an everyday problem.
 
 ## 🛠️ Technical Skills
 
